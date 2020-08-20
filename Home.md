@@ -2,6 +2,8 @@
 
 ### Project Description and working
 
+[TicketDocument1.0-SuperAdmin.docx](https://github.com/saineshwar/QuickDesk/blob/master/TicketDocument/TicketDocument1.0-SuperAdmin.docx)
+
 Support Application is for companies which are into customer support. 
 Let’s take one example of a small company which sells a product; now a customer buys some product from an online store then after using for some months, it stops functioning then the customer goes online to find customer support details to communicate.
 
