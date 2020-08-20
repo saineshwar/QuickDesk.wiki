@@ -1,4 +1,10 @@
-# Support Ticket Application
+# QuickDesk Support Ticket Application
+
+The help desk software for small companies which are into customer support.
+
+<img src="https://github.com/saineshwar/QuickDesk/blob/master/snap/logo.png?raw=true" alt="Banner" title="Banner" style="max-width:100%;">
+
+Project is developed in ASP.NET MVC with SQL Server Database
 
 ### Project Description and working
 
