@@ -23,10 +23,46 @@ Still, if an agent does not respond then it is escalated to a higher authority w
 
 Now if agent admin (team lead) does not reply to ticket it is finally escalated to configured HOD (Head of the department) he is the final person to respond in Hierarchy.
 
-There are six roles in this Application 
+### There are six roles in this Application
 1.	SuperAdmin
 2.	User
 3.	Admin
 4.	Agent
 5.	AgentAdmin
 6.	Hod
+
+<img src="https://github.com/saineshwar/QuickDesk/blob/master/snap/2020-08-19_18-53-17.png?raw=true" alt="Banner" title="Banner" style="max-width:100%;">
+
+### User Role
+
+<img src="https://github.com/saineshwar/QuickDesk/blob/master/snap/2020-08-19_19-18-33.png?raw=true" alt="Banner" title="Banner" style="max-width:100%;">
+
+### Agent Role
+
+<img src="https://github.com/saineshwar/QuickDesk/blob/master/snap/2020-08-19_19-49-09.png?raw=true" alt="Banner" title="Banner" style="max-width:100%;">
+
+### About Platform Used
+Entire Application using Microsoft visual studio 2015 with SQL Server 2019. Frame worked used is ASP.NET MVC 5 and language is C# and Dapper, Entity Framework as ORM and Repository Pattern. Microsoft visual studio 2015 with Update 3.
+
+### Link to download VisualStudio
+https://www.visualstudio.com/vs/older-downloads/
+
+### Link to download Microsoft SQL Server 2019
+https://www.microsoft.com/en-us/sql-server/sql-server-downloads
+
+### External packages which are used in this Project 
+1.	AutoMapper
+2.	CaptchaMvc
+3.	ELMAH
+4.	EPPlus
+5.	Unity
+6.	Unity.Mvc
+7.	EntityFramework
+8.	Bootstrap
+
+### Design Templates
+https://colorlib.com/polygon/gentelella/
+
+### Encryption Library
+1.	SHA512
+2.	AES
